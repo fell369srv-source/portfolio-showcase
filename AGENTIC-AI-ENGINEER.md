@@ -16,7 +16,12 @@ Almost everything I've shipped in the last seven years sits behind a closed door
 
 3. **The rest is product and experiment, not demo.** ResidênciaXP (an LLM-powered medical-education platform, ~93k lines) and my local fine-tuning work are real systems with real users and real data — not showcase repos.
 
-What I *can* show — and what this document is — is the **pattern**: the architecture decisions (ADRs), the measured results (benchmarks, latency, cost), and a live walkthrough on request. The receipts, without the source.
+**What I can show:**
+
+- **[10 production code samples](https://github.com/fell369srv-source?tab=repositories)** — MCP servers, AWS deployments, RAG pipelines, observability dashboards, multi-agent coordination, enterprise gateways, legacy bridges, and CI/CD pipelines
+- **The pattern:** the architecture decisions (ADRs), the measured results (benchmarks, latency, cost), and a live walkthrough on request
+
+The receipts, without the source.
 
 ---
 
