@@ -12,6 +12,23 @@ For roles focused on agentic frameworks, MCP integrations, and LLM-powered syste
 
 ---
 
+## Production code samples
+
+These repos show how I structure production systems:
+
+- **[mcp-operations-server](https://github.com/fell369srv-source/mcp-operations-server)** — MCP server exposing operations tools
+- **[aws-llm-inference-deploy](https://github.com/fell369srv-source/aws-llm-inference-deploy)** — LLM inference on AWS ECS with auto-scaling
+- **[rag-pipeline-pinecone](https://github.com/fell369srv-source/rag-pipeline-pinecone)** — RAG pipeline with Pinecone and LangChain
+- **[ai-observability-dashboard](https://github.com/fell369srv-source/ai-observability-dashboard)** — Observability for LLM apps
+- **[multi-agent-coordinator](https://github.com/fell369srv-source/multi-agent-coordinator)** — Multi-agent coordination system
+- **[enterprise-ai-gateway](https://github.com/fell369srv-source/enterprise-ai-gateway)** — Enterprise AI gateway with auth and rate limiting
+- **[legacy-llm-bridge](https://github.com/fell369srv-source/legacy-llm-bridge)** — Bridge for legacy system integration
+- **[typescript-backend-template](https://github.com/fell369srv-source/typescript-backend-template)** — Production TypeScript backend
+- **[python-backend-template](https://github.com/fell369srv-source/python-backend-template)** — Production Python backend
+- **[ci-cd-llm-pipeline](https://github.com/fell369srv-source/portfolio-showcase/tree/main/examples/ci-cd-llm-pipeline)** — CI/CD for LLM apps
+
+---
+
 ## The operations dashboard (`bn-painel`)
 
 **Problem:** as a co-founder I was the only person across commercial, marketing and operations at once — and the state of each lived in a different place (inbox, Instagram, a spreadsheet, the website). To know how the company was doing I had to check four places by hand, so decisions were made on feel.
