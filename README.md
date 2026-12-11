@@ -6,6 +6,12 @@ I don't keep to-do lists — I build the system that does the work and shows me 
 
 ---
 
+## [Agentic AI Engineer portfolio →](./AGENTIC-AI-ENGINEER.md)
+
+For roles focused on agentic frameworks, MCP integrations, and LLM-powered systems, see the dedicated portfolio that maps my experience to those requirements.
+
+---
+
 ## The operations dashboard (`bn-painel`)
 
 **Problem:** as a co-founder I was the only person across commercial, marketing and operations at once — and the state of each lived in a different place (inbox, Instagram, a spreadsheet, the website). To know how the company was doing I had to check four places by hand, so decisions were made on feel.
