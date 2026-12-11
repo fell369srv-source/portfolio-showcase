@@ -18,7 +18,7 @@ These repos show how I structure production systems:
 
 ### 🎯 Unified Platform
 
-- **[agentic-ai-platform](https://github.com/fell369srv-source/portfolio-showcase/tree/main/examples/agentic-ai-platform)** — Complete platform integrating all components (MCP, multi-agent, RAG, AWS, observability)
+- **[agentic-ai-platform](https://github.com/fell369srv-source/agentic-ai-platform)** — Complete platform integrating all components (MCP, multi-agent, RAG, AWS, observability)
 
 ### 🧩 Individual Components
 
