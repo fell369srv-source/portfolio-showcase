@@ -16,6 +16,12 @@ For roles focused on agentic frameworks, MCP integrations, and LLM-powered syste
 
 These repos show how I structure production systems:
 
+### 🎯 Unified Platform
+
+- **[agentic-ai-platform](https://github.com/fell369srv-source/portfolio-showcase/tree/main/examples/agentic-ai-platform)** — Complete platform integrating all components (MCP, multi-agent, RAG, AWS, observability)
+
+### 🧩 Individual Components
+
 - **[mcp-operations-server](https://github.com/fell369srv-source/mcp-operations-server)** — MCP server exposing operations tools
 - **[aws-llm-inference-deploy](https://github.com/fell369srv-source/aws-llm-inference-deploy)** — LLM inference on AWS ECS with auto-scaling
 - **[rag-pipeline-pinecone](https://github.com/fell369srv-source/rag-pipeline-pinecone)** — RAG pipeline with Pinecone and LangChain
